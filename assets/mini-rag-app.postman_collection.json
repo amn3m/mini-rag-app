@@ -1,0 +1,47 @@
+{
+	"info": {
+		"_postman_id": "112005a0-872e-4317-bab7-e5804770b227",
+		"name": "mini-rag-app",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "48074073",
+		"_collection_link": "https://menem-dev-9013597.postman.co/workspace/Ahmed's-Workspace~6807e005-d554-4534-8418-6c9b3bed4b8e/collection/48074073-112005a0-872e-4317-bab7-e5804770b227?action=share&source=collection_link&creator=48074073"
+	},
+	"item": [
+		{
+			"name": "welcome-request",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "api",
+			"value": "http://127.0.0.1:8000/"
+		}
+	]
+}
